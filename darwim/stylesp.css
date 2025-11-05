@@ -1,0 +1,87 @@
+/* Fuente y colores generales */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    text-align: center;
+}
+
+/* Encabezado */
+header {
+    background: linear-gradient(120deg, #4a90e2, #6a1b9a);
+    color: white;
+    padding: 60px 20px;
+}
+
+.nombre {
+    color: #ffda79;
+}
+
+.subtitulo {
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+/* Sección principal */
+.presentacion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.foto {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 5px solid #4a90e2;
+    margin-bottom: 20px;
+}
+
+.descripcion {
+    max-width: 600px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #4a90e2;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #6a1b9a;
+}
+
+/* Pie de página */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 30px;
+}
+
+footer a {
+    color: #ffda79;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsivo */
+@media (min-width: 768px) {
+    .presentacion {
+        flex-direction: row;
+        justify-content: center;
+        gap: 40px;
+    }
+
+    .descripcion {
+        text-align: left;
+    }
+}

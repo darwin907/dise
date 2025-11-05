@@ -1,0 +1,127 @@
+/* Estilos generales */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #0f0f0f;
+    color: #f1f1f1;
+}
+
+/* Encabezado */
+header {
+    background: linear-gradient(135deg, #0077ff, #111);
+    text-align: center;
+    padding: 70px 20px;
+}
+
+header h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.subtitulo {
+    font-size: 1.2em;
+    color: #a0c4ff;
+}
+
+/* Sección introductoria */
+.intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 20px;
+    text-align: center;
+    gap: 20px;
+}
+
+.foto {
+    width: 220px;
+    border-radius: 50%;
+    border: 4px solid #0077ff;
+    box-shadow: 0 0 20px #0077ff;
+}
+
+.texto-intro {
+    max-width: 700px;
+}
+
+/* Canciones */
+.musica {
+    background-color: #1a1a1a;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.canciones {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.cancion {
+    background-color: #111;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cancion:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #0077ff;
+}
+
+.cancion img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.cancion h3 {
+    margin-top: 15px;
+    color: #00b4ff;
+}
+
+/* Datos */
+.datos {
+    padding: 50px 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.datos ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.datos li {
+    background-color: #1a1a1a;
+    margin: 10px 0;
+    padding: 15px;
+    border-left: 5px solid #00b4ff;
+    border-radius: 5px;
+}
+
+/* Pie de página */
+footer {
+    background-color: #000;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+    color: #ccc;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .intro {
+        padding: 30px 10px;
+    }
+
+    header h1 {
+        font-size: 2.2em;
+    }
+
+    .canciones {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,70 @@
+/* Estilo general */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f6fa;
+    color: #333;
+}
+
+/* Encabezado */
+header {
+    background: linear-gradient(120deg, #00a8ff, #9c88ff);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.subtitulo {
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+/* Sección de intereses */
+.intereses {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 50px;
+}
+
+.interes {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 25px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.interes:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.interes img {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+.interes h2 {
+    color: #00a8ff;
+}
+
+/* Pie de página */
+footer {
+    text-align: center;
+    background-color: #2f3640;
+    color: white;
+    padding: 20px;
+}
+
+/* Adaptable a móvil */
+@media (max-width: 600px) {
+    header {
+        padding: 40px 15px;
+    }
+
+    .intereses {
+        padding: 30px 15px;
+    }
+}
